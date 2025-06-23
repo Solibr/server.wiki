@@ -1,4 +1,5 @@
 Additional features:
+- monitoring (performance, errors, statistics)
 - transaction persisting in database
 - store and customer orders
 - communication to anoher machine with another server using REST and Kafka
